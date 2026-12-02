@@ -1,0 +1,41 @@
+{
+ "name": "dyn_teacher_rgb26l_f0",
+ "kind": "train",
+ "splits": [
+  "train",
+  "val",
+  "test"
+ ],
+ "fold": [
+  0,
+  2
+ ],
+ "proxy_seed": 0,
+ "train": {
+  "model": "yolo26l.pt",
+  "epochs": 30,
+  "imgsz": 640,
+  "batch": 16,
+  "seed": 0,
+  "deterministic": false,
+  "plots": false,
+  "data": "rgb_proxy",
+  "workers": 4,
+  "cache": "disk"
+ },
+ "config": {
+  "stop_after_epoch": null
+ },
+ "predict": [
+  {
+   "weights": "out/dyn_teacher_rgb26l_f0/weights/best.pt",
+   "split": "train",
+   "imgsz": 640
+  },
+  {
+   "weights": "out/dyn_teacher_rgb26l_f0/weights/best.pt",
+   "split": "val",
+   "imgsz": 640
+  }
+ ]
+}

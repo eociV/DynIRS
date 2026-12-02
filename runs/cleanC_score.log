@@ -1,0 +1,4 @@
+dyn_cl_C_s0 {'rgb_all': 60.92, 'rgb_night': 47.73, 'ir_all': 44.2, 'ir_night': 35.93, 'ironly_rec_night': np.float64(23.92), 'rec_dup': np.float64(6.25), 'rec_invisible': np.float64(20.96), 'rec_faint': np.float64(39.34), 'rec_visible': np.float64(50.47), 'false_alarms': 1541}
+dyn_cl_C_s1 {'rgb_all': 61.18, 'rgb_night': 48.24, 'ir_all': 44.52, 'ir_night': 36.36, 'ironly_rec_night': np.float64(23.88), 'rec_dup': np.float64(6.25), 'rec_invisible': np.float64(20.86), 'rec_faint': np.float64(40.76), 'rec_visible': np.float64(53.27), 'false_alarms': 1609}
+dyn_cl_C_s2 {'rgb_all': 61.41, 'rgb_night': 48.41, 'ir_all': 44.65, 'ir_night': 36.54, 'ironly_rec_night': np.float64(24.02), 'rec_dup': np.float64(3.12), 'rec_invisible': np.float64(20.91), 'rec_faint': np.float64(41.71), 'rec_visible': np.float64(54.21), 'false_alarms': 1544}
+wrote D:\YSL\DynIRS\runs\analysis\screen\tables_dyn_cl.md

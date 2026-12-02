@@ -1,0 +1,143 @@
+20:05:01 job dyn_teacher_26l train
+20:05:06 torch 2.11.0+cu128 cuda True NVIDIA GeForce RTX 5060 Ti cpus 16 ram_gb 17.0
+20:05:07 label hashes {"train": "70e4c2d0cbabe560841ed5ca11f7e272853050b8c1dbc8d58953b323e0cf275e", "val": "87e3cba401bf6c8c6151b0dab8eeadb4a6494a91a1ab8d5f417ea31e37df2541", "test": "36d5129f0fea3b5ecc9fce1e44927f117dab3a4688006c2e956356ffd2b8567a"}
+20:05:08 resuming D:\YSL\DynIRS\runs\remote\dyn_teacher_26l\ws\out\dyn_teacher_26l\weights\last.pt
+Ultralytics 8.4.173  Python-3.11.9 torch-2.11.0+cu128 CUDA:0 (NVIDIA GeForce RTX 5060 Ti, 16311MiB)
+[34m[1mengine\trainer: [0magnostic_nms=False, amp=True, angle=1.0, augment=False, auto_augment=randaugment, batch=16, bgr=0.0, box=7.5, cache=disk, cfg=None, channels_last=None, classes=None, close_mosaic=10, cls=0.5, cls_pw=0.0, cls_remap=True, compile=False, conf=None, copy_paste=0.0, copy_paste_mode=flip, cos_lr=False, cutmix=0.0, data=D:\YSL\DynIRS\data\dronevehicle\ir.yaml, degrees=0.0, deterministic=False, device=, dfl=1.5, dgrad=0.5, dis=6.0, distill_model=None, dlam=1.0, dlog=1.0, dnn=False, dropout=0.0, dynamic=False, embed=None, epochs=50, erasing=0.4, exist_ok=True, fliplr=0.5, flipud=0.0, format=torchscript, fraction=1.0, freeze=None, hsv_h=0.015, hsv_s=0.7, hsv_v=0.4, imgsz=640, iou=0.7, kobj=1.0, line_width=None, lr0=0.01, lrf=0.01, mask_ratio=4, max_det=300, mixup=0.0, mode=train, model=D:\YSL\DynIRS\runs\remote\dyn_teacher_26l\ws\out\dyn_teacher_26l\weights\last.pt, momentum=0.937, mosaic=1.0, multi_scale=0.0, name=dyn_teacher_26l, nbs=64, nms=None, opset=None, optimize=False, optimizer=MuSGD, overlap_mask=True, patience=100, perspective=0.0, plots=False, pose=12.0, pretrained=True, profile=False, project=D:\YSL\DynIRS\runs\remote\dyn_teacher_26l\ws\out, quantize=None, rect=False, resume=D:\YSL\DynIRS\runs\remote\dyn_teacher_26l\ws\out\dyn_teacher_26l\weights\last.pt, retina_masks=False, rle=1.0, save=True, save_conf=False, save_crop=False, save_dir=D:\YSL\DynIRS\runs\remote\dyn_teacher_26l\ws\out\dyn_teacher_26l, save_frames=False, save_json=False, save_period=-1, save_txt=False, scale=0.5, seed=0, shear=0.0, show=False, show_boxes=True, show_conf=True, show_labels=True, simplify=True, single_cls=False, source=None, split=val, stream_buffer=False, task=detect, time=None, tracker=tracktrack.yaml, translate=0.1, val=True, verbose=True, vid_stride=1, visualize=False, warmup_bias_lr=0.0, warmup_epochs=3.0, warmup_momentum=0.8, weight_decay=0.0005, workers=4, workspace=None
+
+                   from  n    params  module                                       arguments                     
+  0                  -1  1      1856  ultralytics.nn.modules.conv.Conv             [3, 64, 3, 2]                 
+  1                  -1  1     73984  ultralytics.nn.modules.conv.Conv             [64, 128, 3, 2]               
+  2                  -1  2    173824  ultralytics.nn.modules.block.C3k2            [128, 256, 2, True, 0.25]     
+  3                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+  4                  -1  2    691712  ultralytics.nn.modules.block.C3k2            [256, 512, 2, True, 0.25]     
+  5                  -1  1   2360320  ultralytics.nn.modules.conv.Conv             [512, 512, 3, 2]              
+  6                  -1  2   2234368  ultralytics.nn.modules.block.C3k2            [512, 512, 2, True]           
+  7                  -1  1   2360320  ultralytics.nn.modules.conv.Conv             [512, 512, 3, 2]              
+  8                  -1  2   2234368  ultralytics.nn.modules.block.C3k2            [512, 512, 2, True]           
+  9                  -1  1    656896  ultralytics.nn.modules.block.SPPF            [512, 512, 5, 3, True]        
+ 10                  -1  2   1455616  ultralytics.nn.modules.block.C2PSA           [512, 512, 2]                 
+ 11                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 12             [-1, 6]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 13                  -1  2   2496512  ultralytics.nn.modules.block.C3k2            [1024, 512, 2, True]          
+ 14                  -1  1         0  torch.nn.modules.upsampling.Upsample         [None, 2, 'nearest']          
+ 15             [-1, 4]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 16                  -1  2    756736  ultralytics.nn.modules.block.C3k2            [1024, 256, 2, True]          
+ 17                  -1  1    590336  ultralytics.nn.modules.conv.Conv             [256, 256, 3, 2]              
+ 18            [-1, 13]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 19                  -1  2   2365440  ultralytics.nn.modules.block.C3k2            [768, 512, 2, True]           
+ 20                  -1  1   2360320  ultralytics.nn.modules.conv.Conv             [512, 512, 3, 2]              
+ 21            [-1, 10]  1         0  ultralytics.nn.modules.conv.Concat           [1]                           
+ 22                  -1  1   1974784  ultralytics.nn.modules.block.C3k2            [1024, 512, 1, True, 0.5, True]
+ 23        [16, 19, 22]  1   2806326  ultralytics.nn.modules.head.Detect           [5, 1, True, [256, 512, 512]] 
+YOLO26l summary: 392 layers, 26,184,054 parameters, 26,184,054 gradients, 93.5 GFLOPs
+
+Transferred 1092/1092 items from pretrained weights
+[34m[1mAMP: [0mrunning Automatic Mixed Precision (AMP) checks...
+[34m[1mAMP: [0mchecks passed 
+WARNING [34m[1mtrain: [0mSlow image access detected (ping: 0.40.2 ms, read: 25.87.8 MB/s, size: 117.9 KB). Use local storage instead of remote/mounted storage for better performance. See https://docs.ultralytics.com/guides/model-training-tips
+[34m[1malbumentations: [0mBlur(p=0.01, blur_limit=(3, 7)), MedianBlur(p=0.01, blur_limit=(3, 7)), ToGray(p=0.01, method='weighted_average', num_output_channels=3), CLAHE(p=0.01, clip_limit=(1.0, 4.0), tile_grid_size=(8, 8))
+WARNING [34m[1mval: [0mSlow image access detected (ping: 0.20.1 ms, read: 30.13.9 MB/s, size: 121.5 KB). Use local storage instead of remote/mounted storage for better performance. See https://docs.ultralytics.com/guides/model-training-tips
+[34m[1moptimizer:[0m MuSGD(lr=0.01, momentum=0.937) with parameter groups 178 weight(decay=0.0), 190 weight(decay=0.0005), 190 bias(decay=0.0)
+Resuming training D:\YSL\DynIRS\runs\remote\dyn_teacher_26l\ws\out\dyn_teacher_26l\weights\last.pt from epoch 41 to 50 total epochs
+Using 17951 train, 1469 val images for fraction=1.0 at imgsz=640
+Using 4 dataloader workers
+Logging results to [1mD:\YSL\DynIRS\runs\remote\dyn_teacher_26l\ws\out\dyn_teacher_26l[0m
+Starting training for 50 epochs...
+Closing dataloader mosaic
+[34m[1malbumentations: [0mBlur(p=0.01, blur_limit=(3, 7)), MedianBlur(p=0.01, blur_limit=(3, 7)), ToGray(p=0.01, method='weighted_average', num_output_channels=3), CLAHE(p=0.01, clip_limit=(1.0, 4.0), tile_grid_size=(8, 8))
+
+      Epoch    GPU_mem   box_loss   cls_loss    l1_loss  Instances       Size
+                   all       1469      24222      0.822      0.812      0.839      0.628
+
+      Epoch    GPU_mem   box_loss   cls_loss    l1_loss  Instances       Size
+                   all       1469      24222      0.818      0.814      0.838      0.627
+
+      Epoch    GPU_mem   box_loss   cls_loss    l1_loss  Instances       Size
+                   all       1469      24222      0.825      0.809      0.838      0.627
+
+      Epoch    GPU_mem   box_loss   cls_loss    l1_loss  Instances       Size
+                   all       1469      24222      0.827      0.811       0.84      0.628
+
+      Epoch    GPU_mem   box_loss   cls_loss    l1_loss  Instances       Size
+                   all       1469      24222       0.82      0.818       0.84      0.628
+
+      Epoch    GPU_mem   box_loss   cls_loss    l1_loss  Instances       Size
+                   all       1469      24222      0.822      0.815      0.838      0.627
+
+      Epoch    GPU_mem   box_loss   cls_loss    l1_loss  Instances       Size
+                   all       1469      24222      0.813      0.821      0.836      0.626
+
+      Epoch    GPU_mem   box_loss   cls_loss    l1_loss  Instances       Size
+                   all       1469      24222      0.822       0.81      0.835      0.625
+
+      Epoch    GPU_mem   box_loss   cls_loss    l1_loss  Instances       Size
+                   all       1469      24222       0.82       0.81      0.834      0.624
+
+      Epoch    GPU_mem   box_loss   cls_loss    l1_loss  Instances       Size
+                   all       1469      24222      0.825      0.806      0.832      0.623
+
+10 epochs completed in 1.125 hours.
+Optimizer stripped from D:\YSL\DynIRS\runs\remote\dyn_teacher_26l\ws\out\dyn_teacher_26l\weights\last.pt, 53.0MB
+Optimizer stripped from D:\YSL\DynIRS\runs\remote\dyn_teacher_26l\ws\out\dyn_teacher_26l\weights\best.pt, 53.0MB
+
+Validating D:\YSL\DynIRS\runs\remote\dyn_teacher_26l\ws\out\dyn_teacher_26l\weights\best.pt...
+Ultralytics 8.4.173  Python-3.11.9 torch-2.11.0+cu128 CUDA:0 (NVIDIA GeForce RTX 5060 Ti, 16311MiB)
+YOLO26l summary (fused): 188 layers, 24,749,595 parameters, 0 gradients, 86.5 GFLOPs
+                   all       1469      24222      0.835      0.806      0.852      0.638
+                   car       1387      20373      0.951      0.965      0.985      0.712
+                 truck        423       1449      0.808      0.716      0.818      0.591
+                   bus        286        769      0.941      0.961      0.975       0.79
+                   van        292        724      0.711      0.656      0.688      0.513
+           freight_car        287        907      0.765      0.734      0.793      0.585
+Speed: 0.1ms preprocess, 5.1ms inference, 0.0ms loss, 0.8ms postprocess per image
+21:13:09 trained dyn_teacher_26l epochs_done 50 secs 4081 finished True
+50,4049.33,0.87428,0.27799,0.00314,0.82494,0.80617,0.83225,0.62311,1.01112,0.41378,0.00401,0.000894,0.000298,0.000894,0.000298,0.000894,0.000298,0.000894,0.000298
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+WARNING 'half' is deprecated and will be removed in the future. Use 'quantize' instead.
+21:13:31 predicted 1469 images 70976 boxes 22 s -> preds_val_ir.json
+21:13:31 done
